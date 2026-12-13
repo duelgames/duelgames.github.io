@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+  <linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFB3BC"/><stop offset=".45" stop-color="#F6475F"/><stop offset="1" stop-color="#A8123A"/>
+  </linearGradient>
+  <linearGradient id="fh" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="pole" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d9cce8"/>
+  </linearGradient>
+</defs>
+<ellipse cx="31" cy="56" rx="17" ry="3.6" fill="#3b1a6b" opacity=".22"/>
+<path d="M15 55c0-7.5 7-11.5 16-11.5S47 47.5 47 55z" fill="url(#f)" stroke="#A8123A" stroke-width="1.2"/>
+<ellipse cx="25" cy="48.5" rx="5" ry="2" fill="url(#fh)"/>
+<rect x="27.2" y="9" width="4.6" height="40" rx="2.3" fill="url(#pole)" stroke="#5a3b80" stroke-opacity=".45" stroke-width="1"/>
+<path d="M27.4 16l4.4-2.2M27.4 24l4.4-2.2M27.4 32l4.4-2.2M27.4 40l4.4-2.2" stroke="#F6475F" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M31.8 12.5c7-3.6 11.4 3.4 21-0.6 1-.4 1.9.3 1.9 1.3v15.6c0 .7-.4 1.3-1 1.6-9.9 4.2-14.4-2.8-21.9 1z"
+      fill="url(#f)" stroke="#A8123A" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M34 15.2c5-1.8 8.4 2.2 15.6.2" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="29.5" cy="8.6" r="3.9" fill="url(#g)" stroke="#c97a0a" stroke-width="1"/>
+<circle cx="28.3" cy="7.4" r="1.2" fill="#fff" opacity=".9"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFF3B0"/><stop offset=".45" stop-color="#FFCD3C"/><stop offset="1" stop-color="#C97A0A"/>
+  </linearGradient>
+  <linearGradient id="gh" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient></defs>
+</svg>

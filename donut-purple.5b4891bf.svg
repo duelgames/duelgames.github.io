@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 220 220">
+<defs>
+  <radialGradient id="dpb" cx=".36" cy=".3" r=".78">
+    <stop offset="0" stop-color="#E2BFFF"/><stop offset=".38" stop-color="#9A4DF0"/><stop offset="1" stop-color="#4C1799"/>
+  </radialGradient>
+  <radialGradient id="dpv" cx=".36" cy=".3" r=".8">
+    <stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#4C1799" stop-opacity=".55"/>
+  </radialGradient>
+  <linearGradient id="dph" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/>
+  </linearGradient>
+  <linearGradient id="dpr" x1="0" y1="0" x2="0" y2="1">
+    <stop offset=".35" stop-color="#E2BFFF" stop-opacity="0"/><stop offset="1" stop-color="#E2BFFF" stop-opacity=".9"/>
+  </linearGradient>
+  <clipPath id="dpc"><path fill-rule="evenodd" d="M18 100a82 82 0 1 0 164 0a82 82 0 1 0-164 0ZM70 100a30 30 0 1 1 60 0a30 30 0 1 1-60 0Z" /></clipPath>
+  <filter id="dps" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="dpg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="11"/></filter>
+</defs>
+<g transform="translate(0 9)" filter="url(#dps)" opacity=".38"><path fill-rule="evenodd" d="M18 100a82 82 0 1 0 164 0a82 82 0 1 0-164 0ZM70 100a30 30 0 1 1 60 0a30 30 0 1 1-60 0Z" fill="#3B117A"/></g>
+<path fill-rule="evenodd" d="M18 100a82 82 0 1 0 164 0a82 82 0 1 0-164 0ZM70 100a30 30 0 1 1 60 0a30 30 0 1 1-60 0Z" fill="url(#dpb)"/>
+<g clip-path="url(#dpc)">
+  <circle cx="138" cy="134" r="26" fill="#E2BFFF" fill-opacity=".75" filter="url(#dpg)"/>
+  <circle cx="32.0" cy="128.6" r="4.6" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="30.3" cy="127.0" r="1.2" fill="#fff" fill-opacity=".8"/><circle cx="164.1" cy="141.0" r="4.4" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="162.5" cy="139.5" r="1.1" fill="#fff" fill-opacity=".8"/><circle cx="40.5" cy="38.0" r="4.1" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="39.1" cy="36.5" r="1.0" fill="#fff" fill-opacity=".8"/><circle cx="123.7" cy="93.0" r="3.0" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="122.6" cy="91.9" r="1.0" fill="#fff" fill-opacity=".8"/><circle cx="35.2" cy="37.3" r="3.2" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="34.0" cy="36.2" r="1.0" fill="#fff" fill-opacity=".8"/><circle cx="69.9" cy="50.4" r="5.9" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="67.9" cy="48.4" r="1.5" fill="#fff" fill-opacity=".8"/><circle cx="42.4" cy="63.3" r="6.4" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="40.2" cy="61.0" r="1.6" fill="#fff" fill-opacity=".8"/><circle cx="122.2" cy="151.9" r="6.8" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="119.8" cy="149.6" r="1.7" fill="#fff" fill-opacity=".8"/><circle cx="58.3" cy="90.8" r="3.6" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="57.1" cy="89.5" r="1.0" fill="#fff" fill-opacity=".8"/><circle cx="50.3" cy="140.6" r="8.7" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="47.3" cy="137.5" r="2.2" fill="#fff" fill-opacity=".8"/><circle cx="100.8" cy="89.7" r="6.2" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><circle cx="98.6" cy="87.5" r="1.6" fill="#fff" fill-opacity=".8"/>
+  <circle cx="100" cy="100" r="33" fill="none" stroke="#4C1799" stroke-opacity=".7" stroke-width="10" filter="url(#dps)"/>
+  <path fill-rule="evenodd" d="M18 100a82 82 0 1 0 164 0a82 82 0 1 0-164 0ZM70 100a30 30 0 1 1 60 0a30 30 0 1 1-60 0Z" fill="none" stroke="url(#dpr)" stroke-width="7"/>
+  <path fill-rule="evenodd" d="M18 100a82 82 0 1 0 164 0a82 82 0 1 0-164 0ZM70 100a30 30 0 1 1 60 0a30 30 0 1 1-60 0Z" fill="none" stroke="#4C1799" stroke-opacity=".35" stroke-width="2"/>
+</g>
+<ellipse cx="66" cy="56" rx="28" ry="11" transform="rotate(-32 66 56)" fill="url(#dph)"/>
+<circle cx="36" cy="104" r="6" fill="#fff" fill-opacity=".85"/>
+</svg>

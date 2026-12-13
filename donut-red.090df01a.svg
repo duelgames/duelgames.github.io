@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 220 220">
+<defs>
+  <radialGradient id="drb" cx=".36" cy=".3" r=".78">
+    <stop offset="0" stop-color="#FFB3BC"/><stop offset=".38" stop-color="#F2334F"/><stop offset="1" stop-color="#9A0C28"/>
+  </radialGradient>
+  <radialGradient id="drv" cx=".36" cy=".3" r=".8">
+    <stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#9A0C28" stop-opacity=".55"/>
+  </radialGradient>
+  <linearGradient id="drh" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/>
+  </linearGradient>
+  <linearGradient id="drr" x1="0" y1="0" x2="0" y2="1">
+    <stop offset=".35" stop-color="#FFB3BC" stop-opacity="0"/><stop offset="1" stop-color="#FFB3BC" stop-opacity=".9"/>
+  </linearGradient>
+  <clipPath id="drc"><path fill-rule="evenodd" d="M18 100a82 82 0 1 0 164 0a82 82 0 1 0-164 0ZM70 100a30 30 0 1 1 60 0a30 30 0 1 1-60 0Z" /></clipPath>
+  <filter id="drs" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="drg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="11"/></filter>
+</defs>
+<g transform="translate(0 9)" filter="url(#drs)" opacity=".38"><path fill-rule="evenodd" d="M18 100a82 82 0 1 0 164 0a82 82 0 1 0-164 0ZM70 100a30 30 0 1 1 60 0a30 30 0 1 1-60 0Z" fill="#7A0A20"/></g>
+<path fill-rule="evenodd" d="M18 100a82 82 0 1 0 164 0a82 82 0 1 0-164 0ZM70 100a30 30 0 1 1 60 0a30 30 0 1 1-60 0Z" fill="url(#drb)"/>
+<g clip-path="url(#drc)">
+  <circle cx="138" cy="134" r="26" fill="#FFB3BC" fill-opacity=".75" filter="url(#drg)"/>
+  <path d="M100 100Q145.1 131.5 147.9 231.6L95.1 239.9Q133.4 139.8 100 100Z" fill="#fff" fill-opacity=".26"/><path d="M100 100Q83.9 152.6 -10.3 186.2L-34.6 138.6Q72.4 144.1 100 100Z" fill="#fff" fill-opacity=".26"/><path d="M100 100Q45.0 101.0 -16.1 21.7L21.7 -16.1Q49.5 87.4 100 100Z" fill="#fff" fill-opacity=".26"/><path d="M100 100Q82.1 48.0 138.6 -34.6L186.2 -10.3Q96.4 48.1 100 100Z" fill="#fff" fill-opacity=".26"/><path d="M100 100Q143.9 66.9 239.9 95.1L231.6 147.9Q148.2 80.5 100 100Z" fill="#fff" fill-opacity=".26"/>
+  <circle cx="100" cy="100" r="33" fill="none" stroke="#9A0C28" stroke-opacity=".7" stroke-width="10" filter="url(#drs)"/>
+  <path fill-rule="evenodd" d="M18 100a82 82 0 1 0 164 0a82 82 0 1 0-164 0ZM70 100a30 30 0 1 1 60 0a30 30 0 1 1-60 0Z" fill="none" stroke="url(#drr)" stroke-width="7"/>
+  <path fill-rule="evenodd" d="M18 100a82 82 0 1 0 164 0a82 82 0 1 0-164 0ZM70 100a30 30 0 1 1 60 0a30 30 0 1 1-60 0Z" fill="none" stroke="#9A0C28" stroke-opacity=".35" stroke-width="2"/>
+</g>
+<ellipse cx="66" cy="56" rx="28" ry="11" transform="rotate(-32 66 56)" fill="url(#drh)"/>
+<circle cx="36" cy="104" r="6" fill="#fff" fill-opacity=".85"/>
+</svg>
